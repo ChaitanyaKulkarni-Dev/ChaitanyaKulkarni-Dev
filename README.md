@@ -1,16 +1,44 @@
-## Hi there 👋
+# Hi 👋 I'm Chaitanya
 
-<!--
-**ChaitanyaKulkarni-Dev/ChaitanyaKulkarni-Dev** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## 🚀 About Me
+AI & Data Science Undergraduate  
+Interested in building applications across Artificial Intelligence, backend systems, and mobile development  
+Passionate about learning new technologies and solving real-world problems  
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🛠️ Tech Stack
+- **Programming:** C++, Java, Python  
+- **Backend:** FastAPI, Flask  
+- **Mobile:** Android (Java, XML)  
+- **Concepts:** Machine Learning, Data Structures & Algorithms  
+
+---
+
+## 📌 Projects
+- **AI-Based Social Media Content Moderation System**  
+  NLP-based system for toxicity detection, sentiment analysis, and risk scoring with a FastAPI backend  
+
+- **Pic to Script**  
+  Android application using OCR to extract text from images and convert it into a document  
+
+- **Driver Monitoring System**  
+  AI based system for detecting driver behaviour while driving using YOLO (You Only Look Once) model
+
+---
+
+## 📈 Currently Learning
+- Data Structures & Algorithms using C++ (LeetCode)  
+- Backend development (exploring Spring Boot)  
+- Advanced Machine Learning concepts  
+
+---
+
+## 🔗 Connect with Me
+- LinkedIn: www.linkedin.com/in/chaitanyakulkarni1345
+- LeetCode: https://leetcode.com/u/chitucoder/
+- Gmail: chaitanyakulkarni1345@gmail.com
+
+---
+
+🚀 Always learning, always building

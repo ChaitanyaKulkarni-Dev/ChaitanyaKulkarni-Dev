@@ -36,7 +36,7 @@ Passionate about learning new technologies and solving real-world problems
 
 ## 🔗 Connect with Me
 - LinkedIn: www.linkedin.com/in/chaitanyakulkarni1345
-- LeetCode: https://leetcode.com/u/chitucoder/
+- LeetCode: [https://leetcode.com/u/ChaitanyaKulkarni-Dev/](https://leetcode.com/u/ChaitanyaKulkarni-Dev/)
 - Gmail: chaitanyakulkarni1345@gmail.com
 
 ---

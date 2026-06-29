@@ -16,7 +16,7 @@ Passionate about learning new technologies and solving real-world problems
 ---
 
 ## 📌 Projects
-- **AI-Based Social Media Content Moderation System**  
+- **AI-Based Social Media Comment Moderation System**  
   NLP-based system for toxicity detection, sentiment analysis, and risk scoring with a FastAPI backend  
 
 - **Pic to Script**  
